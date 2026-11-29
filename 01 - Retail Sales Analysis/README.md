@@ -55,3 +55,26 @@ To be completed following analysis.
 
 ## Limitations
 The dataset contains historical transaction records and does not include product costs, profit margins or detailed UK regional information.
+
+## Initial Data Exploration and Quality Assessment
+
+An initial assessment was conducted using Microsoft Excel to evaluate the completeness, validity and timeliness of 541,909 historical retail transaction records.
+
+### Key Findings
+
+- 24.93% of transaction records contain missing customer identifiers.
+- 0.27% of records contain missing product descriptions.
+- 1.96% of transaction records contain negative quantities, subject to validation of the count.
+- 2,515 records contain zero unit prices.
+- Two records contain negative unit prices.
+- 9,288 transaction lines were identified as cancellations.
+- No zero-quantity records were identified.
+- The transaction period matches the published data source.
+
+### Proposed Data Cleaning Strategy
+
+Transactions with missing customer identifiers will be retained for general sales analysis but excluded from customer-specific analysis. Missing product descriptions will be investigated using product identifiers.
+
+Negative quantities, cancellation records and pricing anomalies will be classified before determining their treatment in revenue calculations.
+
+The original dataset will remain unchanged to preserve data integrity and reproducibility.
